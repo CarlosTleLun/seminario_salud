@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seminario sobre salud integral para el profesorado P5</title>
+  <link rel="icon" type="image/x-icon" href="img/seminario-salud.png">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Iconos -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Barra superior -->
+  <div class="top-bar">
+    <div class="social-icons">
+      <a href="https://www.facebook.com/100087414681451" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://www.youtube.com/@direccionprepa5" target="_blank"><i class="fab fa-youtube"></i></a>
+    </div>
+    <div class="top-links">
+
+      <a href="https://www.enp5.unam.mx/" target="_blank">Sitio oficial Prepa 5</a>
+    </div>
+  </div>
+
+  <header>
+    <div class="logo">
+      <img src="img/logos-azul.png" alt="Logo" id="logo">
+    </div>
+
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav>
+      <ul class="menu" id="menu">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#documentacion">Documentación</a></li>
+        <li><a href="#memorias">Memorias</a></li>
+        <li><a href="#" class="openCredits">Créditos</a></li>
+        <li class="cerrar-menu"><a href="#" id="close-menu">Cerrar</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="video/header-video.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay">
+      <h1>Seminario sobre salud integral para el profesorado</h1>
+      <p>Plantel 5</p>
+    </div>
+  </section>
+
+
+  <!-- Texto principal -->
+  <section class="content">
+    <!-- SECCIÓN DOCUMENTACIÓN CON CARDS 3D -->
+    <section id="documentacion" class="section-documentacion">
+      <div class="container">
+        <h2>Documentación</h2>
+
+        <div class="doc-grid">
+          <!-- Card Inscripción -->
+          <div class="doc-card">
+            <div class="doc-card-img">
+              <img src="img/asistencia-c.jpg" alt="Inscripción">
+            </div>
+            <div class="doc-card-content">
+              <h3>Inscripción</h3>
+              <a href="https://forms.gle/XJLAzEFp6uLs7X5s9" target="_blank" class="btn-doc">Ir a inscripción</a>
+            </div>
+          </div>
+
+          <!-- Card Programa -->
+          <div class="doc-card">
+            <div class="doc-card-img">
+              <img src="img/programa.jpg" alt="Programa">
+            </div>
+            <div class="doc-card-content">
+              <h3>Cronograma</h3>
+              <a href="docs/Cronograma_Seminario_de_salud.pdf" target="_blank" class="btn-doc">Ver Programa</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN MEMORIAS CON CARDS 3D -->
+    <section id="memorias" class="section-memorias">
+      <div class="container">
+        <h2>Memorias del Seminario</h2>
+
+        <div class="memorias-grid">
+          <!-- Edición 2025 -->
+          <div class="memoria-card">
+            <div class="memoria-card-img">
+              <img src="img/1seminario.jpg" alt="Edición 2025">
+            </div>
+            <div class="memoria-card-content">
+              <h3>1<sup>er</sup> Seminario</h3>
+              <p>2025</p>
+              <a href="seminario1.html" class="btn-memoria">Conoce más</a>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </section>
+
+
+  </section>
+  <!-- ---------- FOOTER MODERNO - PREPA 5 UNAM ---------- -->
+  <footer class="p5-footer" role="contentinfo">
+    <div class="p5-footer-inner">
+      <!-- Logo y descripción -->
+      <div class="p5-col p5-brand">
+        <img src="img/prepa5.png" alt="Logo Prepa 5 UNAM" class="p5-logo">
+        <p class="p5-desc">
+          Preparatoria No. 5 “José Vasconcelos” · Universidad Nacional Autónoma de México
+          <br><strong>Seminario sobre Salud Integral para el Profesorado</strong>.
+        </p>
+        <div class="p5-social">
+          <a href="https://www.facebook.com/100087414681451" target="_blank" aria-label="Facebook Prepa 5"
+            class="p5-icon">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.youtube.com/@direccionprepa5" target="_blank" aria-label="YouTube Prepa 5"
+            class="p5-icon">
+            <i class="fab fa-youtube"></i>
+          </a>
+        </div>
+      </div>
+
+      <!-- Enlaces rápidos -->
+      <div class="p5f-links-col">
+        <h3>Enlaces</h3>
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#documentacion">Documentación</a></li>
+          <li><a href="#memorias">Memorias</a></li>
+          <li><a href="#" class="openCredits">Créditos</a></li>
+        </ul>
+      </div>
+
+      <!-- Modal -->
+      <div id="creditsModal" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <h2>Créditos</h2>
+          <div class="credit-item">
+            <p class="section-title"><strong>COMITÉ ORGANIZADOR</strong></p>
+            <p class="subtitle">Profesores del Plantel 5 de la Escuela Nacional Preparatoria</p>
+          </div>
+
+          <div class="credit-item">
+            <p><strong>Desarrollo Web</strong></p>
+            <p>T.A. Carlos Tlecuitl Luna</p>
+          </div>
+
+          <div class="credit-item">
+            <p><strong>Administración y Mantenimiento del Servidor Web</strong></p>
+            <p>Mtro. Marco Antonio Martínez Quintana</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CSS -->
+      <style>
+        @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+        /* Fondo del modal */
+        .modal {
+          display: none;
+          position: fixed;
+          z-index: 1000;
+          left: 0;
+          top: 0;
+          width: 100%;
+          height: 100%;
+          background: rgba(10, 10, 10, 0.7);
+          backdrop-filter: blur(6px);
+          justify-content: center;
+          align-items: center;
+          animation: fadeIn 0.4s ease forwards;
+        }
+
+        /* Contenido del modal */
+        .modal-content {
+          position: relative;
+          background: linear-gradient(135deg, #ffffff, #f8f8f8);
+          border-radius: 16px;
+          padding: 2.5rem 2rem;
+          max-width: 550px;
+          width: 90%;
+          text-align: center;
+          box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+          transform: translateY(-40px);
+          animation: slideDown 0.4s ease forwards;
+          font-family: "Inter", sans-serif;
+        }
+
+        /* Título principal */
+        .modal-content h2 {
+          font-size: 1.8rem;
+          color: #333;
+          margin-bottom: 1.2rem;
+          background: linear-gradient(90deg, #131e5a, #2575fc);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          font-weight: 600;
+        }
+
+        /* Subtítulos */
+        .section-title {
+          font-size: 1.1rem;
+          color: #444;
+          letter-spacing: 0.5px;
+          margin-bottom: 0.3rem;
+        }
+
+        .subtitle {
+          font-size: 0.95rem;
+          color: #666;
+          margin-bottom: 1.2rem;
+        }
+
+        /* Bloques de crédito */
+        .credit-item {
+          background: rgba(245, 245, 245, 0.8);
+          border-radius: 10px;
+          padding: 1rem;
+          margin-bottom: 1rem;
+          transition: all 0.3s ease;
+        }
+
+        .credit-item:hover {
+          background: linear-gradient(135deg, #e3f2fd, #f3e5f5);
+          transform: translateY(-3px);
+        }
+
+        .credit-item strong {
+          color: #333;
+          font-weight: 600;
+          display: block;
+          margin-bottom: 0.3rem;
+        }
+
+        .credit-item p:last-child {
+          color: #555;
+          font-size: 0.95rem;
+        }
+
+        /* Botón de cerrar */
+        .close {
+          position: absolute;
+          top: 14px;
+          right: 18px;
+          font-size: 1.6rem;
+          font-weight: bold;
+          color: #888;
+          cursor: pointer;
+          transition: color 0.3s ease;
+        }
+
+        .close:hover {
+          color: #2575fc;
+        }
+
+        /* Animaciones */
+        @keyframes fadeIn {
+          from {
+            opacity: 0;
+          }
+
+          to {
+            opacity: 1;
+          }
+        }
+
+        @keyframes slideDown {
+          from {
+            opacity: 0;
+            transform: translateY(-40px);
+          }
+
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+      </style>
+
+
+      <!-- JavaScript adaptado -->
+      <script>
+        const modal = document.getElementById('creditsModal');
+        const openBtns = document.querySelectorAll('.openCredits'); // Todos los botones
+        const closeBtn = document.querySelector('.close');
+
+        // Abrir modal al hacer clic en cualquiera de los botones
+        openBtns.forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            modal.style.display = 'flex';
+          });
+        });
+
+        // Cerrar modal
+        closeBtn.addEventListener('click', () => {
+          modal.style.display = 'none';
+        });
+
+        // Cerrar si clic fuera del contenido
+        window.addEventListener('click', (e) => {
+          if (e.target == modal) {
+            modal.style.display = 'none';
+          }
+        });
+      </script>
+
+
+      </nav>
+
+      <!-- Contacto / Dirección -->
+      <div class="p5-col p5-contact">
+        <h3>Contacto</h3>
+        <address>
+          Calz. del Hueso 729, Ex Hacienda de Coapa<br>
+          Coyoacán, CP 04960, Ciudad de México
+        </address>
+        <p class="p5-contact-item">
+
+        </p>
+        <p class="p5-contact-item">
+          <a href="mailto:direccion.p5@enp.unam.mx" target="_blank">
+            <span class="emoji-mail">📧</span>
+            <b>direccion.p5@enp.unam.mx</b>
+          </a>
+        </p>
+      </div>
+
+      <!-- Boletín -->
+      <div class="p5-col p5-news">
+        <h3>Enlaces de interés</h3>
+        <ul class="p5-interest">
+          <li><a href="https://www.enp5.unam.mx/" target="_blank">Sitio oficial Prepa 5</a></li>
+          <li><a href="https://www.unam.mx/" target="_blank">Universidad Nacional Autónoma de México</a></li>
+          <li><a href="http://enp.unam.mx/dgenp/" target="_blank">Dirección General de la ENP</a></li>
+          <li><a href="https://www.enp5.unam.mx/SPPdeG/index.html" target="_blank">Seminario Permanente en Perspectiva
+              de Género</a></li>
+          <li><a href="https://www.enp5.unam.mx/seminario_discapacidades/index.html" target="_blank">Seminario Sobre
+              Discapacidades en la Eduación Media Superior</a></li>
+          <li><a href="https://dgenp.mx/TE_ENP5/seminario/" target="_blank">Seminario Acercamiento a las Tecnologías
+              Emergentes</a></li>
+        </ul>
+      </div>
+    </div>
+
+
+
+    <!-- Pie final -->
+    <div class="p5-bottom">
+      <p>© <span id="p5-year"></span> Hecho en México, todos los derechos reservados 2025
+        <br />
+        Esta página puede ser reproducida con fines no lucrativos,
+        <br />
+        siempre y cuando no se mutile, se cite la fuente completa y su
+        dirección electrónica.
+        <br />
+        De otra forma requiere permiso previo por escrito de la institución.
+        <br />
+        <br />
+        Sitio web administrado por:
+        <br />
+        La Escuela Nacional Preparatoria plantel 5.
+        <br />
+      <ul class="p5-bottom-links">
+        <li><a href="https://www.enp5.unam.mx/storage/2024/08/AVISO-DE-PRIVACIDAD-INTEGRAL-enp-5.pdf"
+            target="_blank">Aviso de
+            privacidad Integral</a></li>
+      </ul>
+    </div>
+  </footer>
+  <!-- ---------- FIN FOOTER ---------- -->
+  <script src="js/menu.js"></script>
+  <script src="js/fecha.js"></script>
+  <script src="js/logos.js"></script>
+  <script src="js/scroll-cards.js"></script>
+</body>
+
+</html>
